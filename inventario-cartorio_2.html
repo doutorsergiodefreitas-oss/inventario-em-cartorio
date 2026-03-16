@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventário em Cartório no Estado de São Paulo | Dr. Sérgio de Freitas - OAB 220.773/SP</title>
+    <meta name="description" content="Faça seu inventário em cartório em São Paulo de forma rápida, econômica e sem burocracia. Advogado especializado em sucessões. Atendimento em toda a cidade.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #1e3a5f;
+            --primary-light: #2c5282;
+            --primary-dark: #152a45;
+            --secondary: #c9a227;
+            --secondary-light: #d4af37;
+            --text: #2d3748;
+            --text-light: #718096;
+            --bg: #ffffff;
+            --bg-light: #f7fafc;
+            --success: #38a169;
+            --error: #e53e3e;
+            --warning: #dd6b20;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: white;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.2;
+            color: var(--primary);
+        }
+        
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        
+        .btn-whatsapp {
+            background: #25d366;
+            color: white !important;
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+        
+        /* Hero */
+        .hero {
+            margin-top: 80px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 5rem 2rem;
+        }
+        
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+        
+        .hero h1 span {
+            color: var(--secondary);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            line-height: 1.7;
+        }
+        
+        .hero-benefits {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.05rem;
+        }
+        
+        .benefit-item i {
+            color: var(--secondary);
+        }
+        
+        .hero-cta {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--primary);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            border: none;
+            cursor: pointer;
+            width: fit-content;
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border: 2px solid rgba(255,255,255,0.3);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            width: fit-content;
+        }
+        
+        .hero-card {
+            background: white;
+            color: var(--text);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+        }
+        
+        .hero-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+        }
+        
+        .hero-card p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+        }
+        
+        /* Urgency Bar */
+        .urgency-bar {
+            background: linear-gradient(90deg, #fef3c7, #fde68a);
+            border-left: 5px solid var(--secondary);
+            padding: 1.25rem 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .urgency-bar i {
+            color: var(--warning);
+            font-size: 1.75rem;
+        }
+        
+        .urgency-bar strong {
+            color: var(--primary);
+        }
+        
+        /* Sections */
+        section {
+            padding: 5rem 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+        
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .section-header p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+        
+        /* Vantagens */
+        .vantagens {
+            background: var(--bg-light);
+        }
+        
+        .vantagens-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .vantagem-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--secondary);
+        }
+        
+        .vantagem-icon {
+            width: 65px;
+            height: 65px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+            font-size: 1.75rem;
+        }
+        
+        .vantagem-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .vantagem-card p {
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+        
+        /* Calculadora */
+        .calc-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--bg-light);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .calc-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .calc-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        .calc-group input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 1rem;
+        }
+        
+        .calc-result {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-top: 2rem;
+            text-align: center;
+            border: 2px solid var(--secondary);
+            display: none;
+        }
+        
+        .calc-result.show {
+            display: block;
+        }
+        
+        .calc-value {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        /* Como Funciona */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .step {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--secondary);
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.5rem;
+            font-family: 'Playfair Display', serif;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .step h3 {
+            margin-bottom: 0.75rem;
+            font-size: 1.2rem;
+        }
+        
+        .step p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        /* Requisitos */
+        .requisitos {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .requisitos .section-header h2,
+        .requisitos .section-header p {
+            color: white;
+        }
+        
+        .requisitos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .requisito-card {
+            background: rgba(255,255,255,0.1);
+            padding: 2.5rem;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .requisito-card i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .requisito-card h3 {
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            color: white;
+        }
+        
+        .requisito-card ul {
+            list-style: none;
+        }
+        
+        .requisito-card li {
+            padding: 0.75rem 0;
+            padding-left: 1.75rem;
+            position: relative;
+        }
+        
+        .requisito-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: 700;
+        }
+        
+        .alert-box {
+            background: rgba(201, 162, 39, 0.2);
+            border: 2px solid var(--secondary);
+            padding: 2rem;
+            border-radius: 12px;
+            margin-top: 3rem;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+        
+        .alert-box strong {
+            color: var(--secondary);
+        }
+        
+        /* Sobre */
+        .sobre-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+        
+        .sobre-image-wrapper {
+            background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e0 100%);
+            border-radius: 20px;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: var(--text-light);
+            font-size: 1.2rem;
+        }
+        
+        .sobre-image-wrapper i {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            opacity: 0.3;
+        }
+        
+        .sobre-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .sobre-text > p:first-of-type {
+            font-size: 1.2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .sobre-text p {
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        
+        .credentials {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+            padding-top: 2rem;
+            border-top: 2px solid var(--bg-light);
+        }
+        
+        .credential {
+            text-align: center;
+        }
+        
+        .credential-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.25rem;
+            color: var(--secondary);
+            font-weight: 700;
+        }
+        
+        .credential-label {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+        
+        /* FAQ */
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: white;
+            margin-bottom: 1rem;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+        }
+        
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 1.05rem;
+        }
+        
+        .faq-question i {
+            color: var(--secondary);
+            transition: transform 0.3s;
+        }
+        
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            max-height: 800px;
+        }
+        
+        .faq-whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #25d366;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            font-size: 0.95rem;
+        }
+        
+        /* Contato */
+        .contato-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+        }
+        
+        .contato-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contato-info > p {
+            color: var(--text-light);
+            margin-bottom: 2.5rem;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+        
+        .contato-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+        
+        .contato-method {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            padding: 1.5rem;
+            background: var(--bg-light);
+            border-radius: 12px;
+            text-decoration: none;
+            color: inherit;
+            border: 2px solid transparent;
+            transition: all 0.3s;
+        }
+        
+        .contato-method:hover {
+            border-color: var(--secondary);
+            background: white;
+            transform: translateX(10px);
+        }
+        
+        .method-icon {
+            width: 55px;
+            height: 55px;
+            background: var(--primary);
+            color: var(--secondary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .method-icon.whatsapp {
+            background: #25d366;
+            color: white;
+        }
+        
+        .method-info h4 {
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+            font-size: 1.1rem;
+        }
+        
+        .method-info p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+        
+        .form-container {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border: 1px solid #e2e8f0;
+        }
+        
+        .form-title {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+        
+        .btn-submit {
+            width: 100%;
+            background: var(--primary);
+            color: white;
+            padding: 1.25rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: white;
+            padding: 4rem 2rem 1.5rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-brand h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .footer-brand p {
+            opacity: 0.8;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background: var(--secondary);
+            color: var(--primary);
+        }
+        
+        .footer-links h4 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        
+        .footer-links a:hover {
+            color: var(--secondary);
+            transform: translateX(5px);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+            text-align: center;
+            opacity: 0.6;
+            font-size: 0.9rem;
+        }
+        
+        /* Floating WhatsApp */
+        .float-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+        }
+        
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero-container,
+            .sobre-content,
+            .contato-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 3rem 1.5rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.75rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .social-links {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#" class="logo">
+                <i class="fas fa-balance-scale"></i> Dr. Sérgio de Freitas
+            </a>
+            <ul class="nav-links">
+                <li><a href="#vantagens">Vantagens</a></li>
+                <li><a href="#calculadora">Calculadora</a></li>
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#requisitos">Requisitos</a></li>
+                <li><a href="#faq">Dúvidas</a></li>
+                <li><a href="https://wa.me/5511999482222" class="btn-whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Fale Conosco
+                </a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Inventário em Cartório no Estado de <span>São Paulo</span></h1>
+                <p class="hero-subtitle">
+                    Regularize rapidamente questões de herança, sem processo judicial, de forma econômica e com total segurança jurídica.
+                </p>
+                
+                <div class="hero-benefits">
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span><strong>60% mais barato</strong> que o inventário judicial</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span><strong>Inventário concluído em 15 a 30 dias</strong></span>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <a href="https://wa.me/5511999482222" class="btn-primary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Fale Conosco pelo WhatsApp
+                    </a>
+                    <a href="#calculadora" class="btn-secondary">
+                        <i class="fas fa-calculator"></i> Calcular o Imposto
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="hero-card">
+                    <h3>Você pode fazer</h3>
+                    <p>se todos os herdeiros estiverem de acordo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency Bar -->
+    <div class="urgency-bar">
+        <i class="fas fa-clock"></i>
+        <div>
+            <strong>Atenção:</strong> O inventário deve ser iniciado em até <strong>60 dias</strong> após o falecimento para evitar multas e juros.
+        </div>
+    </div>
+
+    <!-- Vantagens -->
+    <section class="vantagens" id="vantagens">
+        <div class="container">
+            <div class="section-header">
+                <h2>Por que escolher o Inventário em Cartório?</h2>
+                <p>A maneira mais inteligente de regularizar a herança</p>
+            </div>
+            
+            <div class="vantagens-grid">
+                <div class="vantagem-card">
+                    <div class="vantagem-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Agilidade Real</h3>
+                    <p>Enquanto o inventário judicial pode demorar anos, o inventário em Cartório, se os documentos dos bens estiverem em ordem, é concluído no máximo em 30 dias, ou seja, os herdeiros têm acesso aos bens rapidamente, sem esperar anos em filas de tribunais.</p>
+                </div>
+                
+                <div class="vantagem-card">
+                    <div class="vantagem-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Economia de até 60%</h3>
+                    <p>Sem custas judiciais elevadas e sem perícias desnecessárias. Você paga apenas taxas cartorárias reduzidas, impostos e honorários justos, o que significa mais dinheiro na herança para os herdeiros.</p>
+                </div>
+                
+                <div class="vantagem-card">
+                    <div class="vantagem-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Segurança Jurídica Total</h3>
+                    <p>O inventário feito em cartório tem a mesma validade de uma sentença judicial e é aceita em todos os cartórios de imóveis, bancos e órgãos públicos.</p>
+                </div>
+                
+                <div class="vantagem-card">
+                    <div class="vantagem-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Menos Desgaste Familiar</h3>
+                    <p>Sem audiências estressantes, sem confrontos em tribunais. A partilha é feita em ambiente neutro e colaborativo, preservando as relações familiares durante o momento de luto.</p>
+                </div>
+                
+                <div class="vantagem-card">
+                    <div class="vantagem-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>E se um ou mais herdeiros forem menores de idade?</h3>
+                    <p>Herdeiros menores ou incapazes podem participar. Consulte.</p>
+                </div>
+                
+                <div class="vantagem-card">
+                    <div class="vantagem-icon">
+                        <i class="fas fa-file-signature"></i>
+                    </div>
+                    <h3>E se houver testamento?</h3>
+                    <p>É possível fazer inventário em cartório mesmo havendo testamento. Consulte.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculadora Imposto -->
+    <section id="calculadora">
+        <div class="container">
+            <div class="section-header">
+                <h2>Calculadora do Imposto Estadual</h2>
+                <p>Calcule uma estimativa do imposto a ser pago no inventário.</p>
+            </div>
+            
+            <div class="calc-container">
+                <form id="calcForm">
+                    <div class="calc-group">
+                        <label for="valorBens">Valor total dos bens (R$)</label>
+                        <input type="text" id="valorBens" placeholder="Ex: 500.000,00" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+                        <i class="fas fa-calculator"></i> Calcular Imposto Estimado
+                    </button>
+                </form>
+                
+                <div class="calc-result" id="calcResult">
+                    <h4>Imposto estimado a pagar:</h4>
+                    <div class="calc-value" id="calcValue">R$ 0,00</div>
+                    <p style="font-size: 0.875rem; color: var(--text-light); margin-top: 1rem;">
+                        * Este é um valor aproximado. O cálculo exato depende de deduções permitidas por lei e atualização do valor dos bens. Consulte-nos para uma simulação precisa.
+                    </p>
+                    <a href="https://wa.me/5511999482222" class="btn-primary" target="_blank" style="margin-top: 1rem; display: inline-block;">
+                        <i class="fab fa-whatsapp"></i> Falar com especialista
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section id="como-funciona">
+        <div class="container">
+            <div class="section-header">
+                <h2>Como Funciona o Inventário em Cartório</h2>
+                <p>Um passo a passo simplificado do início ao fim, com acompanhamento jurídico em todas as etapas</p>
+            </div>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Análise de seu caso</h3>
+                    <p>Entre em contato para uma avaliação inicial. Iremos verificar se o seu caso se enquadra na opção de Inventário em Cartório.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Documentação</h3>
+                    <p>Orientamos sobre quais documentos serão necessários e auxiliamos em toda a burocracia documental.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Cálculo e Pagamento do imposto</h3>
+                    <p>Calculamos o Imposto e orientamos sobre o pagamento, o que é fundamental para a finalização do inventário.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Assinatura presencial do Inventário</h3>
+                    <p>Comparecimento ao cartório para assinatura do inventário, com a presença obrigatória do advogado e de todos os herdeiros.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h3>Assinatura on line do Inventário</h3>
+                    <p>Se um ou mais herdeiros não puderem ou não quiserem comparecer no cartório, o inventário poderá ser assinado de qualquer lugar pelo aplicativo e-notariado.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">6</div>
+                    <h3>Registros e Transferências</h3>
+                    <p>Após a assinatura do inventário os veículos e imóveis poderão ser transferidos para os herdeiros, bem como as contas bancárias e aplicações poderão ser regularizadas e encerradas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requisitos -->
+    <section class="requisitos" id="requisitos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quem pode fazer Inventário em Cartório?</h2>
+                <p>Conheça os requisitos e veja se o seu caso se enquadra para um inventário em cartório.</p>
+            </div>
+            
+            <div class="requisitos-grid">
+                <div class="requisito-card">
+                    <i class="fas fa-check-double"></i>
+                    <h3>Requisitos Essenciais</h3>
+                    <ul>
+                        <li>Todos os herdeiros devem ser maiores de idade. Se existiram herdeiros menores de idade, consulte.</li>
+                        <li>Consentimento unânime entre todos os herdeiros sobre a divisão dos bens</li>
+                        <li>Presença obrigatória de advogado habilitado em todas as etapas</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="alert-box">
+                <strong>Para saber se o seu caso pode ser feito assim, fale com a gente.</strong> O inventário em cartório é a melhor escolha para quem quer resolver tudo rápido e gastando menos.
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-image">
+                    <div class="sobre-image-wrapper">
+                        <i class="fas fa-user-tie"></i>
+                        <span>Sua Foto Profissional</span>
+                    </div>
+                </div>
+                
+                <div class="sobre-text">
+                    <h2>Dr. Sérgio de Freitas</h2>
+                    <p>
+                        <i class="fas fa-balance-scale"></i> OAB 220.773/SP
+                    </p>
+                    <p>
+                        Atuamos exclusivamente com Direito das Sucessões e Inventários, auxiliando famílias de São Paulo a resolverem questões de herança de maneira digna e ágil. Nosso foco principal é eliminar a burocracia, garantindo que a divisão dos bens aconteça de forma rápida e segura, sem demoras desnecessárias.
+                    </p>
+                    <p>
+                        Nós ampliamos nossa capacidade de resolver casos que antes só podiam ser feitos na justiça. Hoje, fazemos o inventário em cartório mesmo em situações complexas — como aquelas que envolvem testamentos ou herdeiros menores —, priorizando sempre a economia e a rapidez para nossos clientes.
+                    </p>
+                    <p>
+                        Para saber se o seu caso pode ser feito em cartório, fale com a gente. O inventário em cartório é a melhor escolha para quem quer resolver tudo rápido e gastando menos.
+                    </p>
+                    
+                    <div class="credentials">
+                        <div class="credential">
+                            <span class="credential-number">100%</span>
+                            <span class="credential-label">Foco em Sucessões</span>
+                        </div>
+                        <div class="credential">
+                            <span class="credential-number">24h</span>
+                            <span class="credential-label">Resposta Rápida</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Dúvidas Frequentes</h2>
+                <p>Tire suas principais dúvidas sobre o inventário em cartório</p>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quais os documentos necessários para o inventário em cartório?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Muitas pessoas deixam de procurar um advogado porque acham que a lista de documentos é complicada demais. Para facilitar, nós ajudamos você a organizar tudo. No início, o mais importante são os documentos básicos da pessoa que faleceu e dos herdeiros. Caso falte alguma certidão, nós orientamos como conseguir. Os documentos principais são: RG e CPF (de quem faleceu e de todos os herdeiros); Certidão de Óbito; Certidão de Casamento ou Nascimento de todos; Documentos dos bens, tais como o carnê do IPTU da casa ou o documento do carro.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>O inventário em cartório é tão seguro quanto o judicial?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Sim, é totalmente seguro e tem o mesmo valor. A diferença é que ele é muito mais rápido porque não precisa passar pelas filas da Justiça. Nós cuidamos de tudo para que a divisão dos bens seja feita de forma correta e sem riscos para a família.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Todos os herdeiros precisam estar de acordo?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Para fazer no cartório, o ideal é que todos os herdeiros estejam de acordo com a divisão. Se a família concordar, nós conseguimos resolver tudo em poucas semanas.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quanto custa para fazer o inventário?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Os custos dependem do valor dos bens deixados. O que garantimos é que o inventário em cartório é o caminho mais barato, pois evita taxas judiciais e demora menos tempo, o que gera uma grande economia para a família.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Posso começar o processo mesmo sem dinheiro para os impostos agora?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Sim. O mais importante é dar entrada dentro do prazo de 60 dias para evitar multas. Nós orientamos como iniciar o processo para garantir o prazo e depois organizamos o pagamento dos impostos.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quanto tempo demora o inventário em cartório?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        O prazo médio é de <strong>15 a 30 dias</strong>, desde que toda a documentação esteja em ordem e o imposto seja quitado. Isso contrasta com o inventário judicial, que pode levar até vários anos para ser concluído.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quanto custa o inventário em cartório?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Os custos incluem: (1) imposto estadual de 4% sobre o valor dos bens; (2) Taxas cartorárias que serão calculadas de acordo com o valor dos bens herdados; (3) Honorários advocatícios, que irão variar dependendo da complexidade e do valor dos bens que serão herdados.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Posso fazer inventário em cartório se tiver herdeiro menor de idade?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <strong>Sim, em alguns casos.</strong> Herdeiros menores ou incapazes podem participar, desde que preenchidos requisitos específicos. Consulte seu caso para avaliarmos a viabilidade.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>E se existir testamento?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        É possível fazer inventário em cartório mesmo havendo testamento, desde que preenchidas condições específicas. Consulte seu caso para avaliarmos a viabilidade.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Qual o prazo para iniciar o inventário após o falecimento?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        O prazo para começar o inventário é de 60 dias após o falecimento. Se passar disso, haverá cobrança de multa e juros. Por isso, o segredo é dar entrada o quanto antes, mesmo que ainda faltem documentos. É possível começarmos o inventário no prazo para evitar a multa e os juros, e juntarmos o restante dos documentos depois.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Preciso de advogado para fazer inventário em cartório?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <strong>Sim, é obrigatório.</strong> A lei exige que um advogado acompanhe todo o processo de inventário em cartório. Nós somos responsáveis por cuidar de tudo: desde conferir os documentos e calcular os impostos, até garantir que a divisão dos bens seja feita de forma segura e correta para todos os herdeiros.
+                        <br><br>
+                        <a href="https://wa.me/5511999482222" class="faq-whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+        <div class="container">
+            <div class="contato-grid">
+                <div class="contato-info">
+                    <h2>Solicite uma Análise</h2>
+                    <p>Atendimento rápido para todo o estado de São Paulo.</p>
+                    
+                    <div class="contato-methods">
+                        <a href="https://wa.me/5511999482222" class="contato-method" target="_blank">
+                            <div class="method-icon whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>WhatsApp</h4>
+                                <p>(11) 99948-2222</p>
+                            </div>
+                        </a>
+                        
+                        <div class="contato-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>E-mail</h4>
+                                <p>doutorsergiodefreitas@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contato-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>Atendimento</h4>
+                                <p>São Paulo-SP - Atendemos em toda a cidade</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-container">
+                    <div class="form-title">Se preferir, cadastre seu caso e solicite uma análise</div>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telefone">WhatsApp / Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cidade">Cidade/Estado</label>
+                            <input type="text" id="cidade" name="cidade" placeholder="Ex: São Paulo/SP">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="situacao">Situação do caso</label>
+                            <select id="situacao" name="situacao">
+                                <option value="">Selecione...</option>
+                                <option value="recente">Falecimento recente (até 60 dias)</option>
+                                <option value="atrasado">Falecimento há mais de 60 dias</option>
+                                <option value="testamento">Há testamento</option>
+                                <option value="menor">Envolve herdeiro menor</option>
+                                <option value="divida">Há dívidas do espólio</option>
+                                <option value="outro">Outra situação</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensagem">Conte um pouco sobre o caso</label>
+                            <textarea id="mensagem" name="mensagem" placeholder="Descreva brevemente: número de herdeiros, tipo de bens (imóveis, veículos, contas), etc."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i> Solicitar Análise
+                        </button>
+                        
+                        <p style="text-align: center; margin-top: 1rem; font-size: 0.875rem; color: var(--text-light);">
+                            <i class="fas fa-lock"></i> Seus dados estão seguros e não serão compartilhados.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><i class="fas fa-balance-scale"></i> Dr. Sérgio de Freitas</h3>
+                <p>Advocacia especializada em direito sucessório, ajudando famílias de São Paulo a regularizarem heranças de forma rápida, econômica e segura.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#vantagens">Vantagens</a></li>
+                    <li><a href="#calculadora">Calculadora</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                    <li><a href="#requisitos">Requisitos</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Recursos Gratuitos</h4>
+                <ul>
+                    <li><a href="#">Checklist de Documentos</a></li>
+                    <li><a href="#">Guia do Inventário</a></li>
+                    <li><a href="#">Calculadora de Imposto</a></li>
+                    <li><a href="#">Blog Jurídico</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Informações Legais</h4>
+                <ul>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">OAB/SP 220.773</a></li>
+                    <li><a href="#">Código de Ética</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Dr. Sérgio de Freitas. Todos os direitos reservados.</p>
+            <p>OAB/SP 220.773 | São Paulo-SP</p>
+            <p style="margin-top: 0.5rem; font-size: 0.8rem;">Este site não constitui relação advogado-cliente. As informações são de caráter educativo.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/5511999482222" class="float-whatsapp" target="_blank" title="Fale pelo WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                document.querySelectorAll('.faq-item').forEach(faq => {
+                    faq.classList.remove('active');
+                });
+                
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Calculadora de Imposto (4% fixo)
+        function formatCurrency(input) {
+            let value = input.value.replace(/\D/g, '');
+            value = (value / 100).toFixed(2);
+            value = value.replace('.', ',');
+            value = value.replace(/(\d)(?=(\d{3})+(?!\d))/g, '$1.');
+            input.value = 'R$ ' + value;
+        }
+
+        document.getElementById('valorBens').addEventListener('input', function() {
+            formatCurrency(this);
+        });
+
+        document.getElementById('calcForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const valorBens = document.getElementById('valorBens').value;
+            
+            if (!valorBens) {
+                alert('Por favor, preencha o valor dos bens.');
+                return;
+            }
+            
+            const valorNumerico = parseFloat(valorBens.replace(/[^\d,]/g, '').replace(',', '.'));
+            const imposto = valorNumerico * 0.04; // 4% fixo
+            
+            const impostoFormatado = imposto.toLocaleString('pt-BR', {
+                style: 'currency',
+                currency: 'BRL'
+            });
+            
+            document.getElementById('calcValue').textContent = impostoFormatado;
+            document.getElementById('calcResult').classList.add('show');
+        });
+
+        // Formulário de Contato
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nome = document.getElementById('nome').value;
+            const email = document.getElementById('email').value;
+            const telefone = document.getElementById('telefone').value;
+            const cidade = document.getElementById('cidade').value;
+            const situacao = document.getElementById('situacao').value;
+            const situacoes = {
+                'recente': 'Falecimento recente',
+                'atrasado': 'Falecimento há mais de 60 dias',
+                'testamento': 'Há testamento',
+                'menor': 'Envolve herdeiro menor',
+                'divida': 'Há dívidas do espólio',
+                'outro': 'Outra situação',
+                '': 'Não informado'
+            };
+            
+            const texto = `Olá! Meu nome é ${nome || 'Não informado'}, sou de ${cidade || 'Não informado'}. Gostaria de uma análise sobre inventário em cartório. Situação: ${situacoes[situacao]}. Meu e-mail: ${email}${telefone ? '. Meu telefone: ' + telefone : ''}`;
+            const url = `https://wa.me/5511999482222?text=${encodeURIComponent(texto)}`;
+            
+            window.open(url, '_blank');
+        });
+
+        // Máscara de telefone
+        document.getElementById('telefone').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 11) value = value.slice(0, 11);
+            
+            if (value.length > 2) {
+                value = `(${value.slice(0, 2)}) ${value.slice(2)}`;
+            }
+            if (value.length > 10) {
+                value = `${value.slice(0, 9)}-${value.slice(9)}`;
+            }
+            
+            e.target.value = value;
+        });
+
+        // Scroll suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
